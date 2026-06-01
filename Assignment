@@ -1,0 +1,76 @@
+1.Write a program with Abstract class with both abstract and concrete method
+
+abstract class Vehicle {
+
+    
+    abstract void start();
+
+   
+    void stop() {
+        System.out.println("Vehicle stopped");
+    }
+}
+
+class Bike extends Vehicle {
+
+    void start() {
+        System.out.println("Bike started");
+    }
+}
+
+public class AbstractandConcrete {
+    public static void main(String[] args) {
+
+        Bike b = new Bike();
+
+        b.start(); // Abstract method 
+        b.stop();  // Concrete method 
+    }
+}
+
+Output:
+Bike started
+Vehicle stopped
+
+
+2.Write a program with Interface (Employee) which should have abstract method performTask,getSalary and implement the same in subclass (Manager).
+
+interface Employee {
+
+    void performTask();
+
+    void getSalary();
+}
+
+class Manager implements Employee {
+
+    
+    public void performTask() {
+        System.out.println("Manager is performiong the team tasks");
+    }
+
+    public void getSalary() {
+        System.out.println("Manager salary is 40K");
+    }
+
+    
+    public void assignTask() {
+        System.out.println("Manager assigned tasks to employees");
+    }
+}
+
+public class InterfaceMethod {
+    public static void main(String[] args) {
+
+        Manager m = new Manager();
+
+        m.performTask();
+        m.getSalary();
+        m.assignTask();
+    }
+}
+
+Output:
+Manager is performiong the team tasks
+Manager salary is 40K
+Manager assigned tasks to employees
